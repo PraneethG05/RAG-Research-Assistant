@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What retrieval method does the paper use before generation?",
+    "relevant_chunk_ids": [
+      "PAPER_ID_HERE_methods_0"
+    ],
+    "notes": "Replace PAPER_ID_HERE with a real arXiv ID after ingesting a paper. Find real chunk IDs by running: python -c \"from retrieval.vector_store import get_all_chunks_for_bm25; [print(c['id']) for c in get_all_chunks_for_bm25()]\""
+  },
+  {
+    "question": "What dataset was used to evaluate the model?",
+    "relevant_chunk_ids": [],
+    "notes": "Leave relevant_chunk_ids empty to skip precision/recall for this question and only score answer faithfulness."
+  }
+]

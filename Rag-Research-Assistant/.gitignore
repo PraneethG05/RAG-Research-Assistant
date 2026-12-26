@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/papers/raw/*.pdf
+data/chroma_db/
+data/papers_metadata.json
+data/chunks_cache.json
+.venv/
+venv/
